@@ -1,6 +1,8 @@
 # gridcraft-a11y
 
-An accessible **React + Vite** responsive CSS Grid layout builder with real-time **WCAG 2.1 contrast auditing** (`AA Normal`, `AA Large`, `AAA`) and clean CSS export.
+**Live Demo:** https://gridcraft-a11y.vercel.app
+
+An accessible **React + Vite** responsive CSS Grid layout builder with real-time **WCAG 2.1 contrast auditing** (`AA Normal`, `AA Large`, `AAA`) and clean CSS export, styled with an **Architectural Blueprint Studio** theme.
 
 ## Architecture
 
